@@ -13,11 +13,13 @@ Decision-Based Filtering: Narrow results using decision strings.
 Outcome Classification: Organize cases into False Negatives, True Positives, and False Positives.
 One-Click Copy: Copy relevant case identifiers for reporting and knowledge sharing.
 Centralized Navigation: Access different market datasets through a single interface.
+
 🛠️ Technologies
 Microsoft Power Apps
 Microsoft Lists
 Power BI
 HTML, CSS & JavaScript (portfolio recreation)
+
 🔒 Privacy
 
 This public demonstration uses synthetic data and does not connect to internal systems or confidential databases.
